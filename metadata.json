@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de Carga EV",
+  "description": "Calcula el tiempo estimado para cargar la batería de tu coche eléctrico basado en el tamaño, porcentaje y amperaje.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
